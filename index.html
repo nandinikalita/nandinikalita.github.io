@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandini Kalita | Lead Data Scientist & ML Engineer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { padding: 3rem 0; border-bottom: 1px solid var(--border); }
+    .tag { text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; color: var(--accent); font-weight: 600; }
+    h1 { font-size: 2.75rem; margin: 0.5rem 0 1rem; }
+    p.subtitle { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 2rem; }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .stat-card {
+      background: var(--card-bg);
+      padding: 1.25rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .stat-val { font-size: 1.8rem; font-weight: bold; color: var(--accent); }
+    .stat-lbl { font-size: 0.85rem; color: var(--text-muted); }
+    
+    .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    
+    section { padding: 3rem 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; }
+    
+    .project-grid { display: flex; flex-direction: column; gap: 2rem; }
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+    }
+    .project-meta { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-bottom: 0.5rem; }
+    .project-title { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    .project-metric { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem; font-style: italic; }
+    .p-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0; }
+    .p-tag { background: #334155; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; }
+    .project-links { margin-top: 1rem; }
+    .project-links a { color: var(--accent); text-decoration: none; font-weight: 600; margin-right: 1rem; }
+    
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .skill-box {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .skill-box h3 { font-size: 1.1rem; color: var(--accent); margin-bottom: 0.5rem; }
+    
+    footer { text-align: center; padding: 2rem 0; color: var(--text-muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="tag">Portfolio</span>
+      <h1>Nandini Kalita</h1>
+      <p class="subtitle">
+        Lead Data Scientist & Machine Learning Engineer with 9+ years of experience architecting enterprise ML pipelines, deep learning models, and Generative AI solutions across finance, telecom, and retail.
+      </p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-val">9+</div>
+          <div class="stat-lbl">Years in ML & Data Science</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">3</div>
+          <div class="stat-lbl">Core Sectors (Finance, Telecom, Retail)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">GenAI</div>
+          <div class="stat-lbl">LLM Fine-Tuning & PEFT/LoRA</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">San Jose</div>
+          <div class="stat-lbl">California, USA</div>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <a href="https://github.com/nandinikalita" target="_blank" class="btn btn-primary">View GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/nandinikalita" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
+        <a href="#projects" class="btn btn-outline">See Projects</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I specialize in taking complex data challenges and turning them into scalable, production-grade machine learning solutions. Over the past 9+ years, my work has spanned enterprise anomaly detection in financial trading, LLM fine-tuning for dialogue summarization, customer retention modeling, and high-throughput data engineering pipelines. I bridge the gap between advanced research (Generative AI, PyTorch, LSTMs) and reliable MLOps deployments.
+        </p>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Projects</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+          Production systems, Generative AI research, and high-impact machine learning architectures.
+        </p>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-meta">Generative AI · NLP</div>
+            <h3 class="project-title">FLAN-T5 LLM Fine-Tuning for Dialogue Summarization</h3>
+            <div class="project-metric">PEFT / LoRA Optimization · ROUGE Evaluation</div>
+            <p>
+              Fine-tuned FLAN-T5 language models specifically for conversational dialogue summarization. Utilized Parameter-Efficient Fine-Tuning (PEFT) and LoRA adapters to drastically reduce memory overhead while maintaining high ROUGE summarization metrics.
+            </p>
+            <div class="p-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">PyTorch</span>
+              <span class="p-tag">Hugging Face</span>
+              <span class="p-tag">PEFT / LoRA</span>
+              <span class="p-tag">FLAN-T5</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nandinikalita" target="_blank">View GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">Deep Learning · Financial Services</div>
+            <h3 class="project-title">Enterprise Fraud & Anomaly Detection Pipeline</h3>
+            <div class="project-metric">Citi Trade Transaction Monitoring · LSTM Autoencoders</div>
+            <p>
+              Engineered an end-to-end anomaly detection system using LSTM Autoencoders to flag risky trade transactions in real time. Built full data preprocessing and feature reconstruction pipelines to reduce operational risk and minimize false positives.
+            </p>
+            <div class="p-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">LSTM Autoencoders</span>
+              <span class="p-tag">PyTorch / TensorFlow</span>
+              <span class="p-tag">SQL</span>
+              <span class="p-tag">AWS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nandinikalita" target="_blank">View GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">Predictive Analytics · Customer Strategy</div>
+            <h3 class="project-title">Customer Churn & Retention Analytics Engine</h3>
+            <div class="project-metric">Proactive Retention Scoring · High Precision Feature Engineering</div>
+            <p>
+              Architected a predictive customer churn framework combining gradient boosting models and automated feature stores to surface at-risk users before churn events occur. Translated model risk scores into business retention campaigns.
+            </p>
+            <div class="p-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">XGBoost</span>
+              <span class="p-tag">Scikit-Learn</span>
+              <span class="p-tag">SQL</span>
+              <span class="p-tag">Feature Engineering</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nandinikalita" target="_blank">View GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">MLOps · Data Engineering</div>
+            <h3 class="project-title">Scalable ETL & MLOps Infrastructure</h3>
+            <div class="project-metric">Automated Data Pipelines · Containerized Model Serving</div>
+            <p>
+              Built automated ETL/ELT pipelines and deployment infrastructure using Docker, Apache Airflow, and Bitbucket CI/CD to support seamless model retraining and batch inference in AWS environments.
+            </p>
+            <div class="p-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">PySpark</span>
+              <span class="p-tag">Airflow</span>
+              <span class="p-tag">Docker</span>
+              <span class="p-tag">Bitbucket CI/CD</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nandinikalita" target="_blank">View GitHub Repo ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Machine & Deep Learning</h3>
+            <p>LLM Fine-Tuning, Prompt Engineering, PEFT/LoRA, LSTM Autoencoders, XGBoost, Scikit-learn, PyTorch, TensorFlow.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Data Engineering & MLOps</h3>
+            <p>Python, SQL, PySpark, Data Preprocessing, Docker, Apache Airflow, Bitbucket CI/CD, AWS.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Domain Expertise</h3>
+            <p>Financial Anomaly & Fraud Detection, Dialogue Summarization, Churn Analytics, Risk Analytics, Cross-functional Leadership.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Name:</strong> Nandini Kalita</p>
+        <p><strong>Location:</strong> San Jose, California</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nandinikalita" target="_blank" style="color:var(--accent);">linkedin.com/in/nandinikalita</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/nandinikalita" target="_blank" style="color:var(--accent);">github.com/nandinikalita</a></p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Nandini Kalita · Lead Data Scientist & ML Engineer
+    </footer>
+  </div>
+</body>
+</html>
